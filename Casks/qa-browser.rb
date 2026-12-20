@@ -11,5 +11,7 @@ cask "qa-browser" do
   desc "Testing browser that AI tools can drive through MCP"
   homepage "https://browserqa.io/qa-browser"
 
+  depends_on :macos
+
   app "QA Browser.app"
 end
